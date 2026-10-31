@@ -2,9 +2,13 @@
 AI/ML Developer · Backend Engineer · B.Tech AI/ML, SRIT Jabalpur (2023–2027), CGPA 8.65
 
 <p align="center">
+  <img src="https://komarev.com/ghpvc/?username=Mehul-Vishwakarma&label=Profile+visits&color=blueviolet&style=flat-square" alt="Profile visits — Mehul Vishwakarma" />
+</p>
+
+<p align="center">
   <a href="https://mehulvishwakarma.vercel.app/">🌐 Portfolio</a> ·
   <a href="https://drive.google.com/file/d/1PFd8hkXn1_K9p0X27jgrC9rlh_2fG_Wv/view?usp=sharing">📄 Resume</a> ·
-  <a href="https://www.linkedin.com/in/mehulvishwakarma13">💼 LinkedIn</a> ·
+  <a href="https://www.linkedin.com/in/mehulvishwakarma/">💼 LinkedIn</a> ·
   <a href="mailto:mehulvinodv@gmail.com">📧 Email</a> ·
   <a href="https://github.com/Mehul-Vishwakarma">💻 GitHub</a>
 </p>
@@ -135,4 +139,4 @@ Spring Dales Higher Secondary School, Shahdol · 2020–2021 · 81.6%
 
 I'm always open to AI/ML internships, backend roles, hackathons, and collaborative projects.
 
-[Portfolio](https://mehulvishwakarma.vercel.app/) · [LinkedIn](https://www.linkedin.com/in/mehulvishwakarma13) · [GitHub](https://github.com/Mehul-Vishwakarma) · [Email](mailto:mehulvinodv@gmail.com) · [X](https://x.com/MehulVish13)
+[Portfolio](https://mehulvishwakarma.vercel.app/) · [LinkedIn](https://www.linkedin.com/in/mehulvishwakarma/) · [GitHub](https://github.com/Mehul-Vishwakarma) · [Email](mailto:mehulvinodv@gmail.com) · [X](https://x.com/MehulVish13)
