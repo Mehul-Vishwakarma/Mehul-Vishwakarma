@@ -14,7 +14,7 @@ Open to software engineering and AI/ML internship roles for 2026.
 
 <p align="center">
   <a href="https://mehulvishwakarma.vercel.app/">🌐 Portfolio</a> ·
-  <a href="https://mehulvishwakarma.vercel.app/resume.pdf">📄 Resume</a> ·
+  <a href="Mehul_Vishwakarma_Resume.pdf">📄 Resume</a> ·
   <a href="https://www.linkedin.com/in/mehulvishwakarma/">💼 LinkedIn</a> ·
   <a href="mailto:mehulvinodv@gmail.com">📧 Email</a> ·
   <a href="https://github.com/Mehul-Vishwakarma">💻 GitHub</a>
@@ -28,11 +28,11 @@ Open to software engineering and AI/ML internship roles for 2026.
 
 A prerequisite-aware learning path recommender that adapts as the learner demonstrates mastery: Goal → Profile → Skill Gap → Prerequisites → Roadmap → Assessment → Mastery → Adaptive Roadmap.
 
-- Gemini understands and explains; every learning decision (gaps, priority, readiness, ordering, scoring, adaptation) is deterministic Python — testable and explainable.
-- 77 skills, 65 prerequisite edges, 5 careers, 20 assessment questions.
-- Backend: FastAPI + SQLAlchemy + SQLite (local) / Neon PostgreSQL (production intent). Frontend: React 18 + Vite + TypeScript on Vercel.
-- **Testing (local):** 93 backend pytest tests passing; frontend TypeScript strict typecheck and Vite production build green.
-- **Deployment:** Frontend live on Vercel; backend deployed on Render. Full production smoke test (demo → profile → path → assessment → adaptation → tutor) is the remaining step — not yet claimed as verified.
+- Gemini understands and explains; every learning decision (gaps, priority, readiness, ordering, scoring, adaptation) is deterministic code — testable and explainable.
+- 77 skills, 65 prerequisite edges, 8 API modules.
+- Backend: Express + TypeScript with a JSON-backed store and JWT auth. Frontend: React 18 + Vite + TypeScript on Vercel.
+- **Testing:** 33 Vitest/Supertest cases across 4 suites; TypeScript strict typecheck and Vite production build green.
+- **Deployment:** Frontend and API served from Vercel.
 
 🚀 Live: https://path-finder-zeta-blond.vercel.app/ · 💻 Source: https://github.com/Mehul-Vishwakarma/PathFinder
 
@@ -68,12 +68,14 @@ Web app using in-browser MediaPipe pose estimation to recognize movements, track
 
 ## Technical Stack
 
-**Languages:** Python · C++ · SQL · C#
-**Backend:** FastAPI · Flask · REST APIs · OOP
-**Databases:** MySQL · PostgreSQL · SQLite · SQLAlchemy · Prisma
-**AI/ML:** Scikit-learn · Pandas · NumPy · Computer Vision · NLP · GenAI (Gemini API)
-**Frontend:** HTML · CSS · JavaScript · TypeScript · React · Next.js · Vite · Tailwind CSS
-**Tools:** Git · GitHub · Jupyter · Streamlit · Vercel
+**Languages:** Python · TypeScript · JavaScript · SQL · Java
+**Backend:** FastAPI · Flask · Node.js · Express · REST APIs · JWT Auth · Prisma · Socket.IO
+**Databases:** PostgreSQL · MySQL · SQLite · Prisma ORM
+**AI/ML:** Scikit-learn · TensorFlow/Keras · Pandas · NumPy · Matplotlib · CNNs
+**GenAI:** Gemini API · Ollama · Prompt Engineering · RAG · Embeddings
+**Frontend:** React · Next.js 15 · TypeScript · Vite · Tailwind CSS · TanStack Query
+**Testing:** Pytest · Vitest · Supertest
+**Tools:** Git · GitHub · Docker · Jupyter · Streamlit · Vercel · Render
 
 ---
 
@@ -105,8 +107,8 @@ Spring Dales Higher Secondary School, Shahdol · 2020–2021 · 81.6%
 
 ## 🏆 Highlights
 
-- NexGen Hack Ghaziabad 2025 — Finalist, Top 30 of 400+ teams
-- VOID Hacks 7.0 — Finalist, Top 15 of 250+ teams
+- NexGen Hack Ghaziabad 2025 — Finalist, Top 30 of 450+ teams
+- VOID Hacks 7.0 — Finalist, 350+ teams
 - CGPA 8.65 / 10 through 5th semester
 
 ---
