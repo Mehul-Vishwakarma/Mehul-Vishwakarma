@@ -54,7 +54,7 @@ ML pipeline predicting irrigation needs from soil/weather inputs with a Streamli
 
 - Stack: Python, Scikit-learn, Pandas, NumPy, Streamlit
 - 🔗 Source: https://github.com/Mehul-Vishwakarma/smart-irrigation-mv
-- ⚠️ Live demo: https://mehulvish13-smart-irrigation-aicte-shell-app-ire8ba.streamlit.app/ — returns 404; deployment needs re-verification.
+- 🚀 Live demo: https://smart-irrigation-mv.streamlit.app/
 
 ### FitRep — Computer Vision Fitness Tracker
 
