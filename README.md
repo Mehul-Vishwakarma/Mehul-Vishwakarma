@@ -7,7 +7,7 @@ AI/ML Developer · Backend Engineer · B.Tech AI/ML, SRIT Jabalpur (2023–2027)
 
 <p align="center">
   <a href="https://mehulvishwakarma.vercel.app/">🌐 Portfolio</a> ·
-  <a href="https://drive.google.com/file/d/1PFd8hkXn1_K9p0X27jgrC9rlh_2fG_Wv/view?usp=sharing">📄 Resume</a> ·
+  <a href="https://mehulvishwakarma.vercel.app/resume.pdf">📄 Resume</a> ·
   <a href="https://www.linkedin.com/in/mehulvishwakarma/">💼 LinkedIn</a> ·
   <a href="mailto:mehulvinodv@gmail.com">📧 Email</a> ·
   <a href="https://github.com/Mehul-Vishwakarma">💻 GitHub</a>
