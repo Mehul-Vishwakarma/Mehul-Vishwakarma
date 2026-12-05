@@ -40,7 +40,7 @@ A prerequisite-aware learning path recommender that adapts as the learner demons
 Web application to upload Forest Rights Act claim documents, extract beneficiary info, validate fields, and map claims to government schemes.
 
 - Repo stack: Next.js 15, TypeScript, Prisma, SQLite (dev) / PostgreSQL (prod), Socket.IO
-- 🔗 Source: https://github.com/Mehul-Vishwakarma/Terra_Vision
+- 🔗 Source: https://github.com/Mehul-Vishwakarma/fra-atlas
 - ⚠️ Demo link: https://minor-project-am2.streamlit.app/ — unresponsive during this audit; verify before sharing.
 
 ### Smart Irrigation System — ML-Based Irrigation Prediction
