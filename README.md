@@ -1,5 +1,12 @@
 # Mehul Vishwakarma
-AI/ML Developer · Backend Engineer · B.Tech AI/ML, SRIT Jabalpur (2023–2027), CGPA 8.65
+
+**Software Engineer · Backend Developer · AI/ML Engineer**
+
+B.Tech CSE (AI & ML), SRIT Jabalpur (2023–2027) · CGPA 8.65
+
+I build practical, production-ready AI/ML and backend systems — ML pipelines, FastAPI REST APIs, computer vision applications, and adaptive learning platforms. My work spans deterministic Python engines, scalable database design, and full-stack deployment on Vercel and Render. With two national hackathon finals (VOID Hacks 7.0 Top 15/250+; NexGen Hack Top 30/400+) and certifications from IBM, Cisco, and Deloitte Forage, I bring a test-first, engineering-disciplined approach to every project.
+
+Open to software engineering and AI/ML internship roles for 2026.
 
 <p align="center">
   <img src="https://komarev.com/ghpvc/?username=Mehul-Vishwakarma&label=Profile+visits&color=blueviolet&style=flat-square" alt="Profile visits — Mehul Vishwakarma" />
@@ -12,8 +19,6 @@ AI/ML Developer · Backend Engineer · B.Tech AI/ML, SRIT Jabalpur (2023–2027)
   <a href="mailto:mehulvinodv@gmail.com">📧 Email</a> ·
   <a href="https://github.com/Mehul-Vishwakarma">💻 GitHub</a>
 </p>
-
-I build practical AI/ML and software systems — ML pipelines, backend APIs, databases, and modern AI applications. Open to software engineering and AI/ML internship roles for 2026.
 
 ---
 
