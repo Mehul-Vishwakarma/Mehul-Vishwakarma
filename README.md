@@ -46,13 +46,13 @@
 
 **Software Engineer · Backend Developer · AI/ML Engineer** — B.Tech in Computer Science (AI & ML), SRIT Jabalpur (2023–2027).
 
-I build practical, production-ready AI/ML and backend systems: ML pipelines, FastAPI/Express REST APIs, computer-vision apps, and adaptive learning platforms — deployed on Vercel and Render, not left in notebooks. Recently an **AI & Green Skills Intern at Edunet Foundation (AICTE × Shell India)**, where I shipped an ML irrigation-prediction system end to end. Test-first, engineering-disciplined approach to every project.
+I build practical, production-ready AI/ML and backend systems: ML pipelines, FastAPI/Express REST APIs, computer-vision apps, and adaptive learning platforms — deployed on Vercel and Render, not left in notebooks. Recently an **AI & Green Skills Intern at Edunet Foundation (AICTE × Shell India)**, where I shipped an ML irrigation-prediction system end to end. Test-first, engineering-disciplined approach to every project. I'm genuinely passionate about working in the industry — learning new technologies by building real products for real users, and turning classroom knowledge into production experience.
 
 - 🔭 **Currently working on:** PathFinder — an adaptive learning-path recommender (below)
-- 🌱 **Currently exploring:** RAG + embeddings, and backend depth from FastAPI to ASP.NET Core
+- 🌱 **Currently learning:** Rust, DSA, and core CS subjects (DBMS · OS · CN · OOP) — and exploring more technologies as I go (RAG/embeddings · FastAPI → ASP.NET Core)
 - 👯 **Looking to collaborate on:** AI/ML products, hackathon teams, and open-source backend/GenAI work
 - 💬 **Ask me about:** deterministic engines over LLM outputs, prerequisite/skill graphs, ML-to-API deployment, pose-tracking fitness apps
-- 🎯 **Open to:** software engineering and AI/ML internship roles for 2026
+- 🎯 **Open to:** software-engineering and AI/ML internship roles for 2026 — I'm passionate about gaining real industry experience, so I actively look for chances to learn industry tools, workflows, and new technologies on real products
 
 | At a glance | |
 |---|---|
@@ -60,7 +60,8 @@ I build practical, production-ready AI/ML and backend systems: ML pipelines, Fas
 | 🏆 Hackathons | 2× national finalist — NexGen Top 30/450+, VOID Hacks 7.0 Finalist (350+ teams) |
 | 💼 Internship | Edunet Foundation · AICTE · Shell India (Jul–Aug 2025) |
 | 🧪 Testing | 33 Vitest/Supertest cases on the flagship backend |
-| 🚀 Deployed | PathFinder, FitRep, HealthAI Guardian, Smart Irrigation + portfolio |
+| 🚀 Deployed | PathFinder · FRA Atlas · Smart Irrigation · FitRep · HealthAI Guardian + portfolio |
+| 🧪 Projects | 20+ built and explored — best 5 boxed below, rest on GitHub |
 
 ---
 
@@ -99,7 +100,7 @@ flowchart LR
 
 ## 📦 Projects
 
-Every box below is a **live, deployed app** — demo link first, source second. (PathFinder's detailed flow diagram is above; here's how the rest work:)
+**20+ projects built and explored so far** — the best ones are in the boxes below, every one a live, deployed app (demo link first, source second); the rest live on my GitHub. (PathFinder's detailed flow diagram is above; here's how the others work:)
 
 ```mermaid
 flowchart TD
@@ -235,15 +236,16 @@ flowchart TD
       </p>
     </td>
     <td width="50%" valign="top">
-      <h3 align="center">🧪 More Experiments</h3>
+      <h3 align="center">🧪 20+ Projects — More Experiments</h3>
       <p align="center">
-        <b>Small tools, same shipping habit</b><br/>
+        <b>Best ones are boxed above — here's the rest of the lab</b><br/>
         <a href="https://github.com/Mehul-Vishwakarma?tab=repositories"><code>All Repositories</code></a>
       </p>
       <ul>
         <li><b>InsightX</b> — AI data-analyst agent: Streamlit + Gemini LLM + DuckDB SQL lab with executive reports.</li>
         <li><b>Local YouTube Transcript RAG</b> — chat with video transcripts via local RAG pipeline (Python).</li>
         <li><b>dropsort</b> — auto-organizes the Windows Downloads folder by year, month, and file category.</li>
+        <li><b>Also:</b> <a href="https://github.com/Mehul-Vishwakarma/Cleanexit">Cleanexit</a> · <a href="https://github.com/Mehul-Vishwakarma/MediVerse-AI-Powered-Remote-Health-System">MediVerse+</a> · <a href="https://github.com/Mehul-Vishwakarma/vinod-electrical-services">Vinod Electrical Services</a> (client site) · <a href="https://github.com/Mehul-Vishwakarma/Human-Action-Recognition-fitness">Human Action Recognition</a></li>
       </ul>
       <p align="center">
         <img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white" alt="Python" />
@@ -334,6 +336,7 @@ flowchart TD
 
 ## 🔨 Currently Building
 
+- 🦀 **Currently learning:** Rust · DSA · core CS subjects (DBMS · OS · CN · OOP)
 - 🎯 **Placement preparation** — DSA · SQL · DBMS · OS · CN · C#/.NET
 - ⚙️ **Backend depth** — FastAPI → ASP.NET Core, deeper testing and deployment patterns
 
@@ -356,7 +359,7 @@ flowchart TD
 
 <div align="center">
 
-Open to AI/ML internships, backend roles, hackathons, and collaborative projects — my inbox is open.
+Open to AI/ML internships, backend roles, hackathons, and collaborative projects — my inbox is open. I'm passionate about starting my industry journey: learning new technologies and gaining real-world experience by building products people actually use.
 
 [![Portfolio](https://img.shields.io/badge/Portfolio-mehulvishwakarma.vercel.app-0EA5E9?style=for-the-badge&logo=vercel&logoColor=white)](https://mehulvishwakarma.vercel.app/)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-Mehul%20Vishwakarma-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/mehulvishwakarma/)
