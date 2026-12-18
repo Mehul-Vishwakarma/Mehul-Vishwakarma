@@ -287,7 +287,7 @@ Goal → Profile → Skill Gap → Prerequisites → Roadmap → Assessment → 
 ## 📊 GitHub Stats
 
 <div align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=Mehul-Vishwakarma&show_icons=true&hide_border=true&title_color=0EA5E9&icon_color=6366F1&text_color=e2e8f0&bg_color=0f172a" height="175" alt="GitHub stats for Mehul Vishwakarma" />
+  <img src="https://github-readme-stats.vercel.app/api?username=Mehul-Vishwakarma&show_icons=true&hide_border=true&hide=issues,contribs&count_private=true&include_all_commits=true&title_color=0EA5E9&icon_color=6366F1&text_color=e2e8f0&bg_color=0f172a" height="175" alt="GitHub stats for Mehul Vishwakarma" />
   <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Mehul-Vishwakarma&layout=compact&hide_border=true&title_color=0EA5E9&text_color=e2e8f0&bg_color=0f172a" height="175" alt="Top languages for Mehul Vishwakarma" />
 </div>
 
