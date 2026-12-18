@@ -29,7 +29,6 @@
 - [👋 About Me](#-about-me)
 - [🏆 Highlights](#-highlights)
 - [🛠️ What I Build](#-what-i-build)
-- [🚀 Featured Project](#-featured-project)
 - [📦 Projects](#-projects)
 - [💼 Experience](#-experience)
 - [🧰 Technical Stack](#-technical-stack)
@@ -98,107 +97,163 @@ flowchart LR
 
 ---
 
-## 🚀 Featured Project
-
-### 🧭 PathFinder — Adaptive Learning Path Recommender
-
-<p align="center">
-  <b>Prerequisite-aware roadmaps that adapt as the learner demonstrates mastery</b><br/>
-  <a href="https://path-finder-zeta-blond.vercel.app/"><code>Live Demo</code></a> •
-  <a href="https://github.com/Mehul-Vishwakarma/PathFinder"><code>Source</code></a>
-</p>
-
-Goal → Profile → Skill Gap → Prerequisites → Roadmap → Assessment → Mastery → Adaptive Roadmap.
-
-- **Key decision:** Gemini understands and explains; every learning decision (gaps, priority, readiness, ordering, scoring, adaptation) is deterministic code — testable and explainable.
-- **Scale:** 77 skills, 65 prerequisite edges, 8 API modules; Express + TypeScript backend with JWT auth, React 18 + Vite frontend.
-- **Testing:** 33 Vitest/Supertest cases across 4 suites; TypeScript strict typecheck and Vite production build green.
-
-<p align="center">
-  <img src="https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white" alt="TypeScript" />
-  <img src="https://img.shields.io/badge/React-20232A?style=flat-square&logo=react&logoColor=61DAFB" alt="React" />
-  <img src="https://img.shields.io/badge/Express-000000?style=flat-square&logo=express&logoColor=white" alt="Express" />
-  <img src="https://img.shields.io/badge/Vite-646CFF?style=flat-square&logo=vite&logoColor=white" alt="Vite" />
-  <img src="https://img.shields.io/badge/Gemini-8E75B2?style=flat-square&logo=google&logoColor=white" alt="Gemini" />
-  <img src="https://img.shields.io/badge/Vitest-6E9F18?style=flat-square&logo=vitest&logoColor=white" alt="Vitest" />
-</p>
-
----
-
 ## 📦 Projects
 
-### 🗺️ FRA Atlas — Document Digitization & Decision Support
+Every box below is a **live, deployed app** — demo link first, source second. (PathFinder's detailed flow diagram is above; here's how the rest work:)
 
-<p align="center">
-  <b>Forest Rights Act claims: upload → extract → validate → map to government schemes</b><br/>
-  <a href="https://minor-project-am2.streamlit.app/"><code>Live Demo</code></a> •
-  <a href="https://github.com/Mehul-Vishwakarma/Terra_Vision"><code>Source</code></a>
-</p>
+```mermaid
+flowchart TD
+    subgraph FRA["🗺️ FRA Atlas"]
+        A1["📄 Upload claim documents"] --> A2["🔍 Extract + validate fields"] --> A3["📋 Rule-based scheme mapping"]
+    end
+    subgraph IRR["🌾 Smart Irrigation"]
+        B1["🌍 Soil + weather inputs"] --> B2["🤖 Scikit-learn model"] --> B3["📊 Streamlit recommendation"]
+    end
+    subgraph FIT["💪 FitRep"]
+        C1["📷 Camera feed"] --> C2["🧍 MediaPipe pose estimation"] --> C3["🔢 Rep counting + live metrics"]
+    end
+    subgraph HAI["🏥 HealthAI Guardian"]
+        D1["🩺 Symptoms + sensor inputs"] --> D2["🧠 ML risk scoring"] --> D3["💡 Preventive suggestions"]
+    end
 
-- **Key decision:** extraction is machine-assisted, but eligibility mapping is explicit rules — every scheme match can be audited back to a field on the claim.
-- Full-stack app (Next.js 15, TypeScript, Prisma) with role-based dashboards for officials, NGOs/researchers, and community members; public repo also ships an interactive Leaflet claims map with district filtering.
+    style A1 fill:#0f172a,stroke:#38bdf8,stroke-width:2px,color:#f8fafc
+    style A2 fill:#0f172a,stroke:#818cf8,stroke-width:2px,color:#f8fafc
+    style A3 fill:#0f172a,stroke:#34d399,stroke-width:2px,color:#f8fafc
+    style B1 fill:#0f172a,stroke:#38bdf8,stroke-width:2px,color:#f8fafc
+    style B2 fill:#0f172a,stroke:#818cf8,stroke-width:2px,color:#f8fafc
+    style B3 fill:#0f172a,stroke:#fbbf24,stroke-width:2px,color:#f8fafc
+    style C1 fill:#0f172a,stroke:#38bdf8,stroke-width:2px,color:#f8fafc
+    style C2 fill:#0f172a,stroke:#818cf8,stroke-width:2px,color:#f8fafc
+    style C3 fill:#0f172a,stroke:#f472b6,stroke-width:2px,color:#f8fafc
+    style D1 fill:#0f172a,stroke:#38bdf8,stroke-width:2px,color:#f8fafc
+    style D2 fill:#0f172a,stroke:#818cf8,stroke-width:2px,color:#f8fafc
+    style D3 fill:#0f172a,stroke:#34d399,stroke-width:2px,color:#f8fafc
+```
 
-<p align="center">
-  <img src="https://img.shields.io/badge/Next.js-000000?style=flat-square&logo=nextdotjs&logoColor=white" alt="Next.js" />
-  <img src="https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white" alt="TypeScript" />
-  <img src="https://img.shields.io/badge/Prisma-2D3748?style=flat-square&logo=prisma&logoColor=white" alt="Prisma" />
-  <img src="https://img.shields.io/badge/PostgreSQL-316192?style=flat-square&logo=postgresql&logoColor=white" alt="PostgreSQL" />
-  <img src="https://img.shields.io/badge/Socket.io-010101?style=flat-square&logo=socketdotio&logoColor=white" alt="Socket.io" />
-</p>
-
-### 🌾 Smart Irrigation System — ML-Based Irrigation Prediction
-
-<p align="center">
-  <b>Soil + weather inputs → irrigation recommendation, built at the AICTE × Edunet internship</b><br/>
-  <a href="https://smart-irrigation-mv.streamlit.app/"><code>Live Demo</code></a> •
-  <a href="https://github.com/Mehul-Vishwakarma/smart-irrigation-mv"><code>Source</code></a>
-</p>
-
-- **Key decision:** the model recommends; the dashboard explains — field-level users see *why* a zone needs water, not just a score.
-- Scikit-learn pipeline on soil/moisture/environmental features with a Streamlit decision-support UI. Project evaluation reported ~30% lower water use under its setup (self-reported).
-
-<p align="center">
-  <img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white" alt="Python" />
-  <img src="https://img.shields.io/badge/Scikit--learn-F7931E?style=flat-square&logo=scikitlearn&logoColor=white" alt="Scikit-learn" />
-  <img src="https://img.shields.io/badge/Pandas-150458?style=flat-square&logo=pandas&logoColor=white" alt="Pandas" />
-  <img src="https://img.shields.io/badge/Streamlit-FF4B4B?style=flat-square&logo=streamlit&logoColor=white" alt="Streamlit" />
-</p>
-
-### 💪 FitRep — Computer Vision Fitness Tracker
-
-<p align="center">
-  <b>In-browser pose estimation → automatic rep counting and workout metrics</b><br/>
-  <a href="https://fit-rep-ai-fitness-tracker.vercel.app/"><code>Live Demo</code></a> •
-  <a href="https://github.com/Mehul-Vishwakarma/FitRep-AI-Fitness-Tracker"><code>Source</code></a>
-</p>
-
-- **Key decision:** MediaPipe runs entirely in the browser — no video leaves the device, so feedback is real-time and private by design.
-- Next.js + TypeScript app recognizing movements and tracking repetitions with live metrics.
-
-<p align="center">
-  <img src="https://img.shields.io/badge/Next.js-000000?style=flat-square&logo=nextdotjs&logoColor=white" alt="Next.js" />
-  <img src="https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white" alt="TypeScript" />
-  <img src="https://img.shields.io/badge/MediaPipe-009688?style=flat-square" alt="MediaPipe" />
-  <img src="https://img.shields.io/badge/Prisma-2D3748?style=flat-square&logo=prisma&logoColor=white" alt="Prisma" />
-</p>
-
-### 🏥 HealthAI Guardian — Health Risk Assessment (VOID Hacks 7.0)
-
-<p align="center">
-  <b>Early chronic-disease risk screening from symptoms + sensor inputs</b><br/>
-  <a href="https://healthguardianai-two.vercel.app/"><code>Live Demo</code></a> •
-  <a href="https://github.com/Mehul-Vishwakarma/HealthAI-Guardian--void-hacks7.0"><code>Source</code></a>
-</p>
-
-- **Key decision:** pretrained ML models output a risk *score with preventive suggestions* — screening support, never a diagnosis.
-- Built and showcased at VOID Hacks 7.0 (SVVV Indore): Scikit-learn risk models, NLP symptom handling, Arduino/IoT inputs explored.
-
-<p align="center">
-  <img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white" alt="Python" />
-  <img src="https://img.shields.io/badge/Scikit--learn-F7931E?style=flat-square&logo=scikitlearn&logoColor=white" alt="Scikit-learn" />
-  <img src="https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white" alt="TypeScript" />
-  <img src="https://img.shields.io/badge/Arduino-00979D?style=flat-square&logo=arduino&logoColor=white" alt="Arduino" />
-</p>
+<table>
+  <tr>
+    <td width="50%" valign="top">
+      <h3 align="center">🧭 PathFinder — Adaptive Learning Path Recommender</h3>
+      <p align="center">
+        <b>Prerequisite-aware roadmaps that adapt as mastery is demonstrated</b><br/>
+        <a href="https://path-finder-zeta-blond.vercel.app/"><code>Live Demo</code></a> •
+        <a href="https://github.com/Mehul-Vishwakarma/PathFinder"><code>Source</code></a>
+      </p>
+      <ul>
+        <li><b>Key decision:</b> Gemini understands and explains; every learning decision (gaps, priority, readiness, ordering, scoring, adaptation) is deterministic code — testable and explainable.</li>
+        <li><b>Scale &amp; testing:</b> 77 skills · 65 prerequisite edges · 8 API modules — 33 Vitest/Supertest cases, strict TypeScript + production build green.</li>
+      </ul>
+      <p align="center">
+        <img src="https://img.shields.io/github/stars/Mehul-Vishwakarma/PathFinder?style=flat-square" alt="PathFinder GitHub stars" />
+        <img src="https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white" alt="TypeScript" />
+        <img src="https://img.shields.io/badge/React-20232A?style=flat-square&logo=react&logoColor=61DAFB" alt="React" />
+        <img src="https://img.shields.io/badge/Express-000000?style=flat-square&logo=express&logoColor=white" alt="Express" />
+        <img src="https://img.shields.io/badge/Vite-646CFF?style=flat-square&logo=vite&logoColor=white" alt="Vite" />
+        <img src="https://img.shields.io/badge/Gemini-8E75B2?style=flat-square&logo=google&logoColor=white" alt="Gemini" />
+        <img src="https://img.shields.io/badge/Vitest-6E9F18?style=flat-square&logo=vitest&logoColor=white" alt="Vitest" />
+      </p>
+    </td>
+    <td width="50%" valign="top">
+      <h3 align="center">🗺️ FRA Atlas — Digitization &amp; Decision Support</h3>
+      <p align="center">
+        <b>Forest Rights Act claims: upload → extract → validate → map to schemes</b><br/>
+        <a href="https://minor-project-am2.streamlit.app/"><code>Live Demo</code></a> •
+        <a href="https://github.com/Mehul-Vishwakarma/Terra_Vision"><code>Source</code></a>
+      </p>
+      <ul>
+        <li><b>Key decision:</b> extraction is machine-assisted, but eligibility mapping is explicit rules — every scheme match can be audited back to a field on the claim.</li>
+        <li><b>Full-stack:</b> Next.js 15 + Prisma role dashboards (officials · NGOs/researchers · community); public repo ships an interactive Leaflet claims map.</li>
+      </ul>
+      <p align="center">
+        <img src="https://img.shields.io/github/stars/Mehul-Vishwakarma/Terra_Vision?style=flat-square" alt="FRA Atlas GitHub stars" />
+        <img src="https://img.shields.io/badge/Next.js-000000?style=flat-square&logo=nextdotjs&logoColor=white" alt="Next.js" />
+        <img src="https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white" alt="TypeScript" />
+        <img src="https://img.shields.io/badge/Prisma-2D3748?style=flat-square&logo=prisma&logoColor=white" alt="Prisma" />
+        <img src="https://img.shields.io/badge/PostgreSQL-316192?style=flat-square&logo=postgresql&logoColor=white" alt="PostgreSQL" />
+        <img src="https://img.shields.io/badge/Socket.io-010101?style=flat-square&logo=socketdotio&logoColor=white" alt="Socket.io" />
+      </p>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <h3 align="center">🌾 Smart Irrigation System</h3>
+      <p align="center">
+        <b>ML irrigation prediction from soil + weather · AICTE × Edunet internship</b><br/>
+        <a href="https://smart-irrigation-mv.streamlit.app/"><code>Live Demo</code></a> •
+        <a href="https://github.com/Mehul-Vishwakarma/smart-irrigation-mv"><code>Source</code></a>
+      </p>
+      <ul>
+        <li><b>Key decision:</b> the model recommends; the dashboard explains — users see <i>why</i> a zone needs water, not just a score.</li>
+        <li><b>Impact:</b> ~30% lower water use reported under the project evaluation setup (self-reported); Scikit-learn pipeline + Streamlit UI.</li>
+      </ul>
+      <p align="center">
+        <img src="https://img.shields.io/github/stars/Mehul-Vishwakarma/smart-irrigation-mv?style=flat-square" alt="Smart Irrigation GitHub stars" />
+        <img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white" alt="Python" />
+        <img src="https://img.shields.io/badge/Scikit--learn-F7931E?style=flat-square&logo=scikitlearn&logoColor=white" alt="Scikit-learn" />
+        <img src="https://img.shields.io/badge/Pandas-150458?style=flat-square&logo=pandas&logoColor=white" alt="Pandas" />
+        <img src="https://img.shields.io/badge/Streamlit-FF4B4B?style=flat-square&logo=streamlit&logoColor=white" alt="Streamlit" />
+      </p>
+    </td>
+    <td width="50%" valign="top">
+      <h3 align="center">💪 FitRep — Computer Vision Fitness Tracker</h3>
+      <p align="center">
+        <b>In-browser pose estimation → automatic rep counting</b><br/>
+        <a href="https://fit-rep-ai-fitness-tracker.vercel.app/"><code>Live Demo</code></a> •
+        <a href="https://github.com/Mehul-Vishwakarma/FitRep-AI-Fitness-Tracker"><code>Source</code></a>
+      </p>
+      <ul>
+        <li><b>Key decision:</b> MediaPipe runs entirely in the browser — no video leaves the device, so feedback is real-time and private by design.</li>
+        <li><b>Live metrics:</b> movement recognition + repetition tracking with workout metrics surfaced in real time (Next.js + TypeScript).</li>
+      </ul>
+      <p align="center">
+        <img src="https://img.shields.io/github/stars/Mehul-Vishwakarma/FitRep-AI-Fitness-Tracker?style=flat-square" alt="FitRep GitHub stars" />
+        <img src="https://img.shields.io/badge/Next.js-000000?style=flat-square&logo=nextdotjs&logoColor=white" alt="Next.js" />
+        <img src="https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white" alt="TypeScript" />
+        <img src="https://img.shields.io/badge/MediaPipe-009688?style=flat-square" alt="MediaPipe" />
+        <img src="https://img.shields.io/badge/Prisma-2D3748?style=flat-square&logo=prisma&logoColor=white" alt="Prisma" />
+      </p>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <h3 align="center">🏥 HealthAI Guardian — VOID Hacks 7.0</h3>
+      <p align="center">
+        <b>Early chronic-disease risk screening from symptoms + sensors</b><br/>
+        <a href="https://healthguardianai-two.vercel.app/"><code>Live Demo</code></a> •
+        <a href="https://github.com/Mehul-Vishwakarma/HealthAI-Guardian--void-hacks7.0"><code>Source</code></a>
+      </p>
+      <ul>
+        <li><b>Key decision:</b> pretrained ML models output a risk <i>score with preventive suggestions</i> — screening support, never a diagnosis.</li>
+        <li><b>Built at VOID Hacks 7.0</b> (SVVV Indore): Scikit-learn risk models, NLP symptom handling, Arduino/IoT inputs explored.</li>
+      </ul>
+      <p align="center">
+        <img src="https://img.shields.io/github/stars/Mehul-Vishwakarma/HealthAI-Guardian--void-hacks7.0?style=flat-square" alt="HealthAI Guardian GitHub stars" />
+        <img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white" alt="Python" />
+        <img src="https://img.shields.io/badge/Scikit--learn-F7931E?style=flat-square&logo=scikitlearn&logoColor=white" alt="Scikit-learn" />
+        <img src="https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white" alt="TypeScript" />
+        <img src="https://img.shields.io/badge/Arduino-00979D?style=flat-square&logo=arduino&logoColor=white" alt="Arduino" />
+      </p>
+    </td>
+    <td width="50%" valign="top">
+      <h3 align="center">🧪 More Experiments</h3>
+      <p align="center">
+        <b>Small tools, same shipping habit</b><br/>
+        <a href="https://github.com/Mehul-Vishwakarma?tab=repositories"><code>All Repositories</code></a>
+      </p>
+      <ul>
+        <li><b>InsightX</b> — AI data-analyst agent: Streamlit + Gemini LLM + DuckDB SQL lab with executive reports.</li>
+        <li><b>Local YouTube Transcript RAG</b> — chat with video transcripts via local RAG pipeline (Python).</li>
+        <li><b>dropsort</b> — auto-organizes the Windows Downloads folder by year, month, and file category.</li>
+      </ul>
+      <p align="center">
+        <img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white" alt="Python" />
+        <img src="https://img.shields.io/badge/Streamlit-FF4B4B?style=flat-square&logo=streamlit&logoColor=white" alt="Streamlit" />
+        <img src="https://img.shields.io/badge/RAG-6366F1?style=flat-square" alt="RAG" />
+        <img src="https://img.shields.io/badge/Gemini-8E75B2?style=flat-square&logo=google&logoColor=white" alt="Gemini" />
+      </p>
+    </td>
+  </tr>
+</table>
 
 ---
 
