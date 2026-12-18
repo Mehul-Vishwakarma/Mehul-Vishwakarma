@@ -1,7 +1,7 @@
 <div align="center">
 
 <!-- HEADER BANNER -->
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0EA5E9,100:6366F1&height=180&section=header&text=Mehul%20Vishwakarma&fontSize=42&fontColor=ffffff&animation=fadeIn&fontAlignY=35&desc=AI%2FML%20Developer%20%7C%20Python%20%7C%20FastAPI%20%7C%20GenAI&descAlignY=55&descSize=16" width="100%" alt="Mehul Vishwakarma header banner" />
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0EA5E9,50:38BDF8,100:6366F1&height=220&section=header&text=Mehul%20Vishwakarma&fontSize=54&fontColor=ffffff&fontAlignY=38&animation=fadeIn&stroke=38BDF8&strokeWidth=1&desc=AI%2FML%20Engineer%20%7C%20Backend%20Systems%20%7C%20GenAI%20Applications&descFontSize=19&descAlignY=62&descAlign=50" width="100%" alt="Mehul Vishwakarma header banner" />
 
 <!-- TYPING SVG SUBTITLE -->
 <a href="https://github.com/Mehul-Vishwakarma">
